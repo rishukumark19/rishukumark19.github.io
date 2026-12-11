@@ -152,6 +152,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // --- MODAL PREVIEW LOGIC ---
   const modal = document.getElementById("preview-modal");
   const modalFrame = document.getElementById("preview-frame");
+  const modalContent = modal?.querySelector(".modal-content");
   const closeBtn = document.querySelector(".close-modal");
   const previewBtns = document.querySelectorAll(".preview-btn");
 
@@ -161,6 +162,10 @@ document.addEventListener("DOMContentLoaded", () => {
         e.preventDefault();
         const url = btn.getAttribute("data-url");
         if (url) {
+          modalContent?.classList.toggle(
+            "compact-preview",
+            btn.dataset.compactPreview === "true",
+          );
           modalFrame.src = url;
           modal.classList.add("show");
           document.body.style.overflow = "hidden"; // Prevent background scrolling
@@ -170,6 +175,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const closeModal = () => {
       modal.classList.remove("show");
+      modalContent?.classList.remove("compact-preview");
       document.body.style.overflow = "";
       setTimeout(() => {
         modalFrame.src = ""; // Stop video/content

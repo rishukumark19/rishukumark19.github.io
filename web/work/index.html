@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rishu Kumar — Work</title>
+    <link rel="stylesheet" href="../../style.css" />
+    <style>
+      .work-page { max-width: 900px; margin: 0 auto; padding: 10rem 2rem 5rem; }
+      .work-page h1 { margin: 0 0 3rem; font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 300; letter-spacing: -.06em; }
+      .work-card { padding: 2rem 0; border-top: 1px solid var(--border-color); }
+      .work-head { display: flex; justify-content: space-between; gap: 2rem; }
+      .work-head h2 { margin: 0; font-size: 1.3rem; }
+      .work-role, .work-date, .work-card li { color: var(--text-muted); }
+      .work-role { margin: .25rem 0 0; }
+      .work-date { margin: 0; text-align: right; font-size: .9rem; }
+      .working { display: inline-flex; gap: .35rem; align-items: center; margin-left: .5rem; padding: .18rem .45rem; border: 1px solid rgba(34,197,94,.45); border-radius: 5px; color: #a7f3bd; background: rgba(34,197,94,.1); font-size: .72rem; vertical-align: 2px; }
+      .working i { width: 6px; height: 6px; border-radius: 50%; background: #22c55e; }
+      .work-details { margin-top: 1.5rem; padding-top: 1.4rem; border-top: 1px solid var(--border-color); }
+      .work-details h3 { margin: 1.4rem 0 .7rem; font-size: .92rem; }
+      .work-details h3:first-child { margin-top: 0; }
+      .mini-skills { display: flex; flex-wrap: wrap; gap: .5rem; }
+      .mini-skill { width: 34px; height: 30px; display: grid; place-items: center; border: 1px dashed rgba(255,255,255,.18); border-radius: 6px; background: rgba(255,255,255,.045); }
+      .mini-skill img { width: 16px; height: 16px; }
+      .work-details ul { margin: 0; padding-left: 1rem; line-height: 1.6; }
+      .certificate-link { display: inline-block; margin-top: 1.25rem; color: #a5b4fc; text-decoration: none; font-size: .88rem; }
+      @media(max-width:600px){.work-page{padding:8.5rem 1.2rem 3rem}.work-head{gap:1rem}.work-head h2{font-size:1.1rem}.work-date{font-size:.76rem}.work-details{font-size:.9rem}}
+    </style>
+  </head>
+  <body>
+    <aside class="web-side-panel" aria-label="Web portfolio navigation">
+      <a href="/web/">Home</a><a class="active" href="/web/work/">Work</a><a href="/web/projects/">Projects</a><a href="/web/resume/">Resume</a>
+    </aside>
+    <main id="web-content" class="work-page">
+      <p class="portfolio-label">EXPERIENCE</p><h1>Work</h1>
+      <article class="work-card">
+        <div class="work-head"><div><h2>CrossTech <span class="working"><i></i>Working</span></h2><p class="work-role">Freelance Frontend Developer</p></div><p class="work-date">August 2026 - Present<br />Remote</p></div>
+        <div class="work-details"><h3>Technologies &amp; Tools</h3><div class="mini-skills"><span class="mini-skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" /></span><span class="mini-skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" /></span><span class="mini-skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" /></span><span class="mini-skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" /></span></div><h3>What I’ve done</h3><ul><li>Building a freelance website with clear, responsive, and polished user experiences.</li><li>Handling UI design, frontend development, and delivery in direct collaboration with the client.</li></ul></div>
+      </article>
+      <article class="work-card">
+        <div class="work-head"><div><h2>DataNeurus</h2><p class="work-role">Front-End Development Intern</p></div><p class="work-date">January 2026 - July 2026<br />Bengaluru, IN</p></div>
+        <div class="work-details"><h3>Technologies &amp; Tools</h3><div class="mini-skills"><span class="mini-skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" /></span><span class="mini-skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite" /></span><span class="mini-skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" alt="Sass" /></span><span class="mini-skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" /></span></div><h3>What I’ve done</h3><ul><li>Rebuilt the DataNeurus website from scratch from the provided Y-Frame design.</li><li>Built responsive accelerator, insights/blog, and careers flows; the Services page was the only exception.</li><li>Learned React and website design while building modular reusable components.</li><li>Improved the production build through code splitting, lazy-loaded media, SEO metadata, and accessible controls.</li></ul><a class="certificate-link" href="../../resource/Dataneurus_Internship_Certificate_Rishu_Kumar.pdf" target="_blank">✦ View internship certificate</a></div>
+      </article>
+    </main>
+    <script src="../navigation.js"></script>
+  </body>
+</html>

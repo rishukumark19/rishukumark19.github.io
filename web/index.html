@@ -53,6 +53,290 @@
       .grid-card li {
         margin-bottom: 0.5rem;
       }
+
+      /* Personal snapshot — scoped to the web portfolio page */
+      .now-section {
+        background: rgba(129, 140, 248, 0.025);
+      }
+      .now-intro {
+        max-width: 680px;
+        color: var(--text-muted);
+        line-height: 1.75;
+        margin: -1rem 0 2rem;
+      }
+      .now-grid {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr 0.85fr;
+        gap: 1rem;
+      }
+      .now-card {
+        min-height: 230px;
+        padding: 1.6rem;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid var(--border-color);
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.02);
+        transition: transform 0.3s ease, border-color 0.3s ease;
+      }
+      .now-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(129, 140, 248, 0.55);
+      }
+      .now-card.featured {
+        background: linear-gradient(135deg, rgba(99, 102, 241, 0.13), rgba(255, 255, 255, 0.02));
+      }
+      .now-card .label {
+        margin: 0 0 1.5rem;
+        color: #818cf8;
+        font-size: 0.72rem;
+        font-weight: 500;
+        letter-spacing: 0.14em;
+      }
+      .now-card h3 {
+        margin: 0;
+        font-size: 1.2rem;
+        font-weight: 500;
+        color: var(--text-light);
+      }
+      .now-card p:not(.label) {
+        color: var(--text-muted);
+        font-size: 0.9rem;
+        line-height: 1.65;
+      }
+      .now-card a {
+        margin-top: auto;
+        color: var(--text-light);
+        font-size: 0.88rem;
+        text-decoration: none;
+      }
+      .now-card a span { color: #818cf8; }
+      .now-list {
+        margin: 0;
+        padding-left: 1.1rem;
+        color: var(--text-muted);
+        font-size: 0.9rem;
+      }
+      .now-list li + li { margin-top: 0.7rem; }
+
+      /* Compact personal identity at the beginning of the hero */
+      .hero-identity {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 2.8rem;
+        text-align: left;
+      }
+      .hero-identity img {
+        width: 62px;
+        height: 62px;
+        flex: 0 0 auto;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      .hero-identity h2 {
+        margin: 0;
+        color: var(--text-light);
+        font-size: 1.3rem;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+      }
+      .hero-identity p {
+        margin: 0.2rem 0 0;
+        color: var(--text-muted);
+        font-size: 0.9rem;
+      }
+      .hero-identity a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .hero-identity a:hover { color: var(--text-light); }
+      @media (min-width: 601px) {
+        .hero-identity { display: none; }
+      }
+      .copy-email {
+        width: 18px;
+        height: 18px;
+        margin-left: 0.25rem;
+        padding: 0;
+        vertical-align: -4px;
+        border: 0;
+        background: transparent;
+        color: var(--text-muted);
+        cursor: pointer;
+      }
+      .copy-email:hover { color: var(--text-light); }
+      .copy-email svg { width: 100%; height: 100%; }
+      .hero-whatsapp {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        margin-top: 0.6rem;
+        padding: 0.35rem 0.55rem;
+        border-radius: 5px;
+        color: #25d366;
+        font-size: 0.82rem;
+        text-decoration: none;
+        transition: color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+      }
+      .hero-whatsapp:hover {
+        color: #71f0a2;
+        background: rgba(37, 211, 102, 0.14);
+        transform: translateX(3px);
+      }
+      .hero-whatsapp svg { width: 16px; height: 16px; }
+      .certificate-trigger {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        margin-top: 1rem;
+        padding: 0.45rem 0.65rem;
+        border: 1px solid rgba(129, 140, 248, 0.45);
+        border-radius: 6px;
+        background: rgba(99, 102, 241, 0.08);
+        color: #a5b4fc;
+        font-size: 0.78rem;
+        font-family: inherit;
+        cursor: pointer;
+        transition: background 0.2s ease, color 0.2s ease;
+      }
+      .certificate-trigger:hover {
+        background: rgba(99, 102, 241, 0.2);
+        color: var(--text-light);
+      }
+      .certificate-trigger span { font-size: 1rem; }
+      #certificate-frame {
+        width: 100%;
+        height: 100%;
+        border: 0;
+        background: white;
+      }
+      .tech-icon-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+      .tech-skill {
+        position: relative;
+        width: 34px;
+        height: 30px;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        border: 1px dashed rgba(255, 255, 255, 0.18);
+        border-radius: 6px;
+        background: rgba(255, 255, 255, 0.045);
+        box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.06), inset 0 1px 4px rgba(255, 255, 255, 0.03);
+        transition: background 0.22s ease, border-color 0.22s ease;
+      }
+      .tech-skill img { width: 16px; height: 16px; object-fit: contain; }
+      .tech-skill .next-mark { font-size: 0.85rem; font-weight: 700; color: var(--text-light); }
+      .tech-name { position: absolute; z-index: 2; top: calc(100% + 7px); left: 50%; padding: 0.3rem 0.45rem; border: 1px solid var(--border-color); border-radius: 4px; background: var(--bg-darker); color: var(--text-light); font-size: 0.72rem; font-weight: 500; line-height: 1; white-space: nowrap; opacity: 0; pointer-events: none; transform: translate(-50%, -3px); transition: opacity 0.18s ease, transform 0.18s ease; }
+      .tech-skill:hover .tech-name { opacity: 1; }
+      .tech-skill:hover .tech-name { transform: translate(-50%, 0); }
+      .experience-card {
+        margin-bottom: 0;
+        padding: 1.8rem 0;
+      }
+      .experience-card-header {
+        display: flex;
+        justify-content: space-between;
+        gap: 1.5rem;
+      }
+      .experience-company-line { display: flex; align-items: center; gap: 0.65rem; }
+      .experience-company-line h3 { margin: 0; font-size: 1.15rem; font-weight: 600; }
+      .working-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        padding: 0.2rem 0.45rem;
+        border: 1px solid rgba(34, 197, 94, 0.45);
+        border-radius: 5px;
+        background: rgba(34, 197, 94, 0.1);
+        color: #a7f3bd;
+        font-size: 0.72rem;
+      }
+      .working-badge i { width: 6px; height: 6px; border-radius: 50%; background: #22c55e; }
+      .experience-role { margin: 0.25rem 0 0; color: var(--text-muted); font-size: 0.9rem; }
+      .experience-date { color: var(--text-muted); font-size: 0.88rem; line-height: 1.5; text-align: right; }
+      .experience-date span { display: block; }
+      .experience-card-body { margin-top: 1.3rem; padding-top: 1.25rem; border-top: 1px solid var(--border-color); }
+      .experience-card-body h4 { margin: 0 0 0.75rem; color: var(--text-light); font-size: 0.9rem; font-weight: 600; }
+      .experience-card-body .tech-icon-row { margin-bottom: 1.25rem; }
+      .what-done { margin: 0; padding: 0; list-style: none; color: var(--text-muted); font-size: 0.9rem; }
+      .what-done li { position: relative; padding-left: 0.75rem; line-height: 1.6; }
+      .what-done li::before { content: '•'; position: absolute; left: 0; color: var(--text-muted); }
+      .experience-toggle { display: none; }
+      .inline-preview {
+        display: inline;
+        padding: 0;
+        border: 0;
+        border-bottom: 1px solid #818cf8;
+        border-radius: 0;
+        background: transparent;
+        color: var(--text-light);
+        font: inherit;
+        font-weight: 500;
+        line-height: inherit;
+      }
+      .inline-preview:hover {
+        border-color: #a5b4fc;
+        background: transparent;
+        color: #a5b4fc;
+        transform: none;
+      }
+      .mobile-hero-summary { display: none; }
+      @media (max-width: 768px) {
+        .now-grid { grid-template-columns: 1fr; }
+        .now-card { min-height: 200px; }
+        .hero-identity { margin-bottom: 2rem; }
+        .hero-identity img { width: 54px; height: 54px; }
+      }
+      @media (max-width: 600px) {
+        .hero-left > .portfolio-label,
+        .hero-left > .hero-title,
+        .hero-left > .hero-subtitle { display: none; }
+        .mobile-hero-summary {
+          display: block;
+          margin: 0 0 1.8rem;
+          color: var(--text-light);
+          font-size: 1.05rem;
+          font-weight: 500;
+          line-height: 1.6;
+        }
+        .experience-card-header { gap: 0.8rem; }
+        .experience-date { font-size: 0.78rem; }
+      }
+      @media (max-width: 600px) {
+        .experience-card { padding: 1rem 0; }
+        .experience-card-header {
+          display: grid;
+          grid-template-columns: minmax(0, 1fr) auto auto;
+          align-items: start;
+          gap: 0.55rem;
+        }
+        .experience-company-line { gap: 0.4rem; }
+        .experience-company-line h3 { font-size: 1.05rem; }
+        .experience-role { font-size: 0.82rem; }
+        .experience-date { font-size: 0.75rem; }
+        .experience-toggle {
+          width: 26px;
+          height: 26px;
+          display: grid;
+          place-items: center;
+          border: 1px solid var(--border-color);
+          border-radius: 50%;
+          background: transparent;
+          color: var(--text-light);
+          cursor: pointer;
+          transition: transform 0.22s ease, background 0.22s ease;
+        }
+        .experience-toggle:hover { background: rgba(255, 255, 255, 0.08); }
+        .experience-toggle span { line-height: 1; transition: transform 0.22s ease; }
+        .experience-card.is-expanded .experience-toggle span { transform: rotate(180deg); }
+        .experience-card-body { display: none; }
+        .experience-card.is-expanded .experience-card-body { display: block; }
+      }
     </style>
   </head>
   <body>
@@ -77,24 +361,35 @@
         <div class="nav-content">
           <ul class="nav-links">
             <li><a href="../">Home</a></li>
-            <li><a href="#home">Intro</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#leadership">Leadership</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="../video/">Video Work</a></li>
+            <li><a href="/web/">Web Home</a></li>
+            <li><a href="/web/work/">Work</a></li>
+            <li><a href="/web/projects/">Projects</a></li>
+            <li><a href="/web/resume/">Resume</a></li>
           </ul>
         </div>
       </div>
     </div>
 
+    <aside class="web-side-panel" aria-label="Web portfolio navigation">
+      <a class="active" href="/web/">Home</a>
+      <a href="/web/work/">Work</a>
+      <a href="/web/projects/">Projects</a>
+      <a href="/web/resume/">Resume</a>
+    </aside>
 
+    <main id="web-content">
     <!-- Hero Section -->
     <!-- Hero Section -->
     <section id="home" class="hero">
-      <div class="hero-container">
+      <div class="hero-container home-hero-container">
         <div class="hero-left">
+          <div class="hero-identity">
+            <img src="../resource/rishu_kumar_img.jpg" alt="Rishu Kumar" />
+            <div>
+              <h2>Rishu Kumar</h2>
+              <p>Frontend Developer</p>
+            </div>
+          </div>
           <p class="portfolio-label">FRONTEND DEVELOPER / 2026</p>
           <h1 class="hero-title"><span>Rishu</span><span>Kumar</span></h1>
           <p class="hero-subtitle">
@@ -102,15 +397,15 @@
             applications using <strong>React</strong> and
             <strong>modern JavaScript</strong>.
           </p>
+          <p class="mobile-hero-summary">Focused on React and modern JavaScript.</p>
           <div class="status-info">
             <span class="status-dot"></span>
-            <span>Intern at DataNeurus</span>
+            <span>Freelance project with CrossTech</span>
             <span>Bengaluru, Karnataka, India</span>
           </div>
           <div class="cta-buttons">
             <a
-              href="../resource/Rishu_Kumar_Resume_Dev.pdf"
-              target="_blank"
+              href="/web/resume/"
               class="btn-icon"
               >📄 Resume</a
             >
@@ -126,28 +421,11 @@
               class="btn-icon"
               >LinkedIn</a
             >
+            <a href="https://wa.me/919234642116?text=Hi%20Rishu%2C%20I%27d%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noreferrer" class="btn-icon">WhatsApp</a>
+            <a href="mailto:rishukumar.work@gmail.com" class="btn-icon">Email</a>
           </div>
         </div>
 
-        <div class="hero-right">
-          <div class="currently-section">
-            <p class="section-label">FOCUS</p>
-            <h3>Full Stack Development</h3>
-            <p class="company-link">DataNeurus Intern</p>
-          </div>
-
-          <div class="focus-section">
-            <p class="section-label">CORE STACK</p>
-            <div class="skill-badges">
-              <span class="skill">React.js</span>
-              <span class="skill">JavaScript (ES6+)</span>
-              <span class="skill">TypeScript</span>
-              <span class="skill">Tailwind CSS</span>
-              <span class="skill">Next.js</span>
-              <span class="skill">Git</span>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -156,51 +434,63 @@
       <div class="container">
         <h2>Work Experience</h2>
 
-        <div class="experience-item">
-          <div class="timeline-header">
-            <h3>Full Stack Developer Intern</h3>
-            <span class="date">Jan 2026 — Present</span>
+        <article class="experience-item experience-card">
+          <div class="experience-card-header">
+            <div>
+              <div class="experience-company-line">
+                <h3>CrossTech</h3>
+                <span class="working-badge"><i></i>Working</span>
+              </div>
+              <p class="experience-role">Freelance Frontend Developer</p>
+            </div>
+            <p class="experience-date"><span>August 2026 - Present</span><span>Remote</span></p>
+            <button class="experience-toggle" type="button" aria-expanded="false" aria-controls="crosstech-details" aria-label="Expand CrossTech experience"><span>⌄</span></button>
           </div>
-          <p class="company">DataNeurus</p>
-          <ul class="achievements">
-            <li>
-              Collaborating in structured development workflows and improving
-              frontend code quality.
-            </li>
-            <li>
-              Learning production-level practices including clean architecture
-              and teamwork.
-            </li>
-          </ul>
-          <div class="tech-stack">
-            <span>React</span>
-            <span>Full Stack</span>
-            <span>Production</span>
+          <div class="experience-card-body" id="crosstech-details">
+            <h4>Technologies &amp; Tools</h4>
+            <div class="tech-icon-row">
+              <div class="tech-skill" aria-label="React"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="" /><span class="tech-name">React</span></div>
+              <div class="tech-skill" aria-label="JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="" /><span class="tech-name">JavaScript</span></div>
+              <div class="tech-skill" aria-label="Tailwind CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="" /><span class="tech-name">Tailwind</span></div>
+              <div class="tech-skill" aria-label="Figma"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="" /><span class="tech-name">Figma</span></div>
+            </div>
+            <h4>What I’ve done</h4>
+            <ul class="what-done">
+              <li>Currently building a freelance website with clear, responsive, and polished user experiences.</li>
+              <li>Handling UI design, frontend development, and delivery in direct collaboration with the client.</li>
+            </ul>
           </div>
-        </div>
+        </article>
 
-        <div class="experience-item">
-          <div class="timeline-header">
-            <h3>Freelance Frontend Developer</h3>
-            <span class="date">Aug 2025 — Dec 2025</span>
+        <article class="experience-item experience-card">
+          <div class="experience-card-header">
+            <div>
+              <div class="experience-company-line"><h3>DataNeurus</h3></div>
+              <p class="experience-role">Front-End Development Intern</p>
+            </div>
+            <p class="experience-date"><span>January 2026 - July 2026</span><span>Bengaluru, IN</span></p>
+            <button class="experience-toggle" type="button" aria-expanded="false" aria-controls="dataneurus-details" aria-label="Expand DataNeurus experience"><span>⌄</span></button>
           </div>
-          <p class="company">CrossTech</p>
-          <ul class="achievements">
-            <li>
-              Built multiple responsive client websites end-to-end using modern
-              UI practices.
-            </li>
-            <li>
-              Managed UI design, development, and delivery while communicating
-              with clients.
-            </li>
-          </ul>
-          <div class="tech-stack">
-            <span>Frontend</span>
-            <span>Web Design</span>
-            <span>Accessibility</span>
+          <div class="experience-card-body" id="dataneurus-details">
+            <h4>Technologies &amp; Tools</h4>
+            <div class="tech-icon-row">
+              <div class="tech-skill" aria-label="React"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="" /><span class="tech-name">React</span></div>
+              <div class="tech-skill" aria-label="Vite"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="" /><span class="tech-name">Vite</span></div>
+              <div class="tech-skill" aria-label="Sass"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" alt="" /><span class="tech-name">Sass</span></div>
+              <div class="tech-skill" aria-label="JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="" /><span class="tech-name">JavaScript</span></div>
+              <div class="tech-skill" aria-label="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="" /><span class="tech-name">Git</span></div>
+            </div>
+            <h4>What I’ve done</h4>
+            <ul class="what-done">
+              <li><button class="preview-btn inline-preview" data-url="https://test.dataneurus.ai/" data-compact-preview="true">Rebuilt the DataNeurus website</button> from scratch using the provided Y-Frame design as the visual direction.</li>
+              <li>Translated the new visual direction into responsive pages across the platform, including accelerator, insight/blog, and careers flows; the Services page was the only exception.</li>
+              <li>Learned React and website design while building a modular, reusable component system instead of reproducing the legacy site page by page.</li>
+              <li>Worked with Vite, Sass, React Router, and Git to structure the application and its route-based experience.</li>
+              <li>Improved production quality with code splitting, lazy-loaded media, SEO metadata, and accessible navigation and interactive controls.</li>
+            </ul>
+            <button class="certificate-trigger" type="button" aria-haspopup="dialog"><span aria-hidden="true">✦</span> Internship Certificate</button>
           </div>
-        </div>
+        </article>
       </div>
     </section>
 
@@ -689,8 +979,17 @@
     <footer class="footer">
       <p>© 2026 Rishu Kumar. All rights reserved.</p>
     </footer>
+    </main>
 
     <script src="../script.js"></script>
+    <script src="./navigation.js"></script>
+    <script>
+      document.querySelector('.copy-email')?.addEventListener('click', async function () {
+        await navigator.clipboard.writeText('rishukumar.work@gmail.com');
+        this.title = 'Copied!';
+        setTimeout(() => { this.title = 'Copy email address'; }, 1600);
+      });
+    </script>
 
     <!-- Preview Modal -->
     <div id="preview-modal" class="modal">
@@ -699,6 +998,41 @@
         <iframe id="preview-frame" src="" frameborder="0"></iframe>
       </div>
     </div>
+
+    <div id="certificate-modal" class="modal" role="dialog" aria-modal="true" aria-label="Internship certificate">
+      <div class="modal-content">
+        <button class="close-modal close-certificate" type="button" aria-label="Close certificate">&times;</button>
+        <iframe id="certificate-frame" title="DataNeurus internship certificate" src=""></iframe>
+      </div>
+    </div>
+    <script>
+      const certificateTrigger = document.querySelector('.certificate-trigger');
+      const certificateModal = document.getElementById('certificate-modal');
+      const certificateFrame = document.getElementById('certificate-frame');
+      const closeCertificate = document.querySelector('.close-certificate');
+      const closeCertificatePreview = () => {
+        certificateModal.classList.remove('show');
+        document.body.style.overflow = '';
+        certificateFrame.src = '';
+      };
+      certificateTrigger?.addEventListener('click', () => {
+        certificateFrame.src = '../resource/Dataneurus_Internship_Certificate_Rishu_Kumar.pdf';
+        certificateModal.classList.add('show');
+        document.body.style.overflow = 'hidden';
+      });
+      closeCertificate?.addEventListener('click', closeCertificatePreview);
+      certificateModal?.addEventListener('click', (event) => {
+        if (event.target === certificateModal) closeCertificatePreview();
+      });
+
+      document.querySelectorAll('.experience-toggle').forEach((button) => {
+        button.addEventListener('click', () => {
+          const card = button.closest('.experience-card');
+          const expanded = card.classList.toggle('is-expanded');
+          button.setAttribute('aria-expanded', String(expanded));
+        });
+      });
+    </script>
   </body>
 </html>
 

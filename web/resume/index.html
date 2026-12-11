@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rishu Kumar — Resume</title>
+    <link rel="stylesheet" href="../../style.css" />
+    <style>
+      .resume-page { max-width: 900px; margin: 0 auto; padding: 10rem 2rem 5rem; }
+      .resume-page h1 { margin: 0 0 3rem; font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 300; letter-spacing: -.06em; }
+      .resume-viewer { width: 100%; height: min(1120px, calc(100vh - 11rem)); margin: 0 auto; display: block; border: 1px solid var(--border-color); border-radius: 8px; background: #fff; }
+      .resume-download { display: block; width: fit-content; margin: 1.25rem auto 0; color: var(--text-muted); font-size: .85rem; text-decoration: none; }
+      .resume-download:hover { color: var(--text-light); }
+      @media(max-width:600px){.resume-page{padding:8.5rem 1.2rem 3rem}.resume-viewer{height:70vh}}
+    </style>
+  </head>
+  <body>
+    <aside class="web-side-panel" aria-label="Web portfolio navigation">
+      <a href="/web/">Home</a><a href="/web/work/">Work</a><a href="/web/projects/">Projects</a><a class="active" href="/web/resume/">Resume</a>
+    </aside>
+    <main id="web-content" class="resume-page">
+      <p class="portfolio-label">CURRICULUM VITAE</p><h1>Resume</h1>
+      <iframe class="resume-viewer" src="https://drive.google.com/file/d/12HzLEPpGWQu613HaZNUHLx8_DIDkgHO0/preview" title="Rishu Kumar resume" allow="autoplay"></iframe>
+      <a class="resume-download" href="https://drive.google.com/uc?export=download&id=12HzLEPpGWQu613HaZNUHLx8_DIDkgHO0">Download Resume ↓</a>
+    </main>
+    <script src="../navigation.js"></script>
+  </body>
+</html>
